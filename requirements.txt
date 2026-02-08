@@ -1,0 +1,10 @@
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+databricks-sql-connector
+onnxruntime<1.20
+chromadb
+fastapi[standard]
+dash
+nbformat
